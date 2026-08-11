@@ -60,17 +60,4 @@ Launch the .py files in your preferred environment such as Google Colab, Jupyter
 Execute each script to see how variables, print(), input(), type casting, loops, and conditions work together.
 Many scripts will prompt you for input — simply type your response and press Enter.
 
-4. Interact with the programs  
-Try entering different values to see how the logic changes.
 
-- Test calculators
-
-- Try decision‑making scripts
-
-- Experiment with loops and repeated actions
-
-5. Modify the code  
-Change variable values, add new conditions, or extend loops to deepen your understanding of Python fundamentals.
-
-6. Use as learning reference  
-Each script demonstrates a core concept — use them as templates for your own beginner Python projects.
