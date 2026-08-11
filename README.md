@@ -1,14 +1,12 @@
-# PYTHON-BASICS
-
-## 🐍 Python Basics Project
+# 🐍 Python Basics Project
 
 ## 📘 Project Overview
 
-This project was completed during the Data Technician Bootcamp, focusing on mastering Python programming fundamentals. The goal was to build logic, perform calculations, and create interactive scripts that engage users through input and output operations.
+This project was completed during the Data Technician Bootcamp week 6, focusing on mastering Python programming fundamentals. The goal was to build logic, perform calculations, and create interactive scripts that engage users through input and output operations.
 
 ## 🧠 Skills Demonstrated
 
-## 🔤 Core Programming Concepts
+ ### 🔤 Core Programming Concepts
 
   - 🧮 **Variables** – Stored and manipulated data values for calculations and logic building.
   
@@ -19,7 +17,7 @@ This project was completed during the Data Technician Bootcamp, focusing on mast
   - 🔄  **Typecasting** – Converted data types (e.g., int(), float(), str()) to ensure accurate operations
 
 
-## ⚙️ Control Flow & Logic
+### ⚙️ Control Flow & Logic
 
   - 🧩 if Statements – Applied conditional logic to make decisions based on user input or data.
   
@@ -27,7 +25,7 @@ This project was completed during the Data Technician Bootcamp, focusing on mast
   
   - 🔂 while Loops – Executed code blocks until specific conditions were met, enabling dynamic program flow.
 
-## 💡 Practical Applications
+### 💡 Practical Applications
 
   - Built simple calculators and decision-making scripts using variables and if statements.
   
@@ -37,7 +35,7 @@ This project was completed during the Data Technician Bootcamp, focusing on mast
   
   - Demonstrated logical thinking and structured problem-solving through Python syntax.
 
-## 🚀 Outcomes
+### 🚀 Outcomes
 
   - Developed a strong foundation in Python programming and logical reasoning.
   
@@ -51,7 +49,7 @@ This project was completed during the Data Technician Bootcamp, focusing on mast
   - 🗂️ Notebook-based scripting and testing
 
 
-## 🧭 How to Use
+### 🧭 How to Use
 1. Download or clone the repository  
 Use the Code button on GitHub to download the project as a ZIP file or clone it to your local machine.
 
