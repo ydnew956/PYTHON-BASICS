@@ -48,8 +48,9 @@ This project was completed during the Data Technician Bootcamp week 6, focusing 
   - 🧮 Basic Python Libraries
   - 🗂️ Notebook-based scripting and testing
 ### Example
-<img width="1158" height="338" alt="Screenshot 2026-08-12 085655" src="https://github.com/user-attachments/assets/c884a714-e4e6-4921-8e6e-faccb40d8771" />
+<img width="1158" height="338" alt="Screenshot of Python code example of a simple desk system asking user for input of Age and name " src="https://github.com/user-attachments/assets/c884a714-e4e6-4921-8e6e-faccb40d8771" />
 
+<img width="1214" height="413" alt="Screenshot of Python code for a basic security check" src="https://github.com/user-attachments/assets/a60dee83-3f9d-4968-b7c5-399b688db775" />
 
 ### 🧭 How to Use
 1. Download or clone the repository  
