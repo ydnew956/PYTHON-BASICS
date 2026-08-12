@@ -48,10 +48,6 @@ This project was completed during the Data Technician Bootcamp week 6, focusing 
   -  Python (Google Colab / Jupyter Notebook)
   -  Basic Python Libraries
   -  Notebook-based scripting and testing
-### Example
-<img width="1158" height="338" alt="Screenshot of Python code example of a simple desk system asking user for input of Age and name " src="https://github.com/user-attachments/assets/c884a714-e4e6-4921-8e6e-faccb40d8771" />
-
-<img width="1214" height="413" alt="Screenshot of Python code for a basic security check" src="https://github.com/user-attachments/assets/a60dee83-3f9d-4968-b7c5-399b688db775" />
 
 ###  How to Use
 1. Download or clone the repository  
@@ -63,5 +59,13 @@ Launch the .py files in your preferred environment such as Google Colab, Jupyter
 3. Run the scripts  
 Execute each script to see how variables, print(), input(), type casting, loops, and conditions work together.
 Many scripts will prompt you for input — simply type your response and press Enter.
+
+### Example
+```
+print("Welcome to our community centre")
+name = input("Please enter your name here: ")
+age = input("Please enter your age here: ")
+
+print("Hi", name + ", " "welcome to the Community Centre! \nAt", age + ", " "you're eligible for our young adults programme.")
 
 
