@@ -16,6 +16,7 @@ This project was completed during the Data Technician Bootcamp week 6, focusing 
   
   -   **Typecasting** – Converted data types (e.g., int(), float(), str()) to ensure accurate operations
 
+  -    Applied slicing with **.loc[]** and **.iloc[]** to select rows and columns precisely.
 
 ###  Control Flow & Logic
 
