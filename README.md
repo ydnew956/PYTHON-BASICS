@@ -1,31 +1,31 @@
-# 🐍 Python Basics Project
+#  Python Basics Project
 
-## 📘 Project Overview
+##  Project Overview
 
 This project was completed during the Data Technician Bootcamp week 6, focusing on mastering Python programming fundamentals. The goal was to build logic, perform calculations, and create interactive scripts that engage users through input and output operations.
 
-## 🧠 Skills Demonstrated
+##  Skills Demonstrated
 
- ### 🔤 Core Programming Concepts
+ ###  Core Programming Concepts
 
-  - 🧮 **Variables** – Stored and manipulated data values for calculations and logic building.
+  -  **Variables** – Stored and manipulated data values for calculations and logic building.
   
-  - 🖨️ **print() Function** – Displayed messages, results, and feedback to users.
+  -  **print() Function** – Displayed messages, results, and feedback to users.
   
-  - ⌨️ **input() Function** – Collected user input to make programs interactive and dynamic.
+  -  **input() Function** – Collected user input to make programs interactive and dynamic.
   
-  - 🔄  **Typecasting** – Converted data types (e.g., int(), float(), str()) to ensure accurate operations
+  -   **Typecasting** – Converted data types (e.g., int(), float(), str()) to ensure accurate operations
 
 
-### ⚙️ Control Flow & Logic
+###  Control Flow & Logic
 
-  - 🧩 if Statements – Applied conditional logic to make decisions based on user input or data.
+  -  if Statements – Applied conditional logic to make decisions based on user input or data.
   
-  - 🔁 for Loops – Iterated through sequences to perform repeated tasks efficiently.
+  -  for Loops – Iterated through sequences to perform repeated tasks efficiently.
   
-  - 🔂 while Loops – Executed code blocks until specific conditions were met, enabling dynamic program flow.
+  -  while Loops – Executed code blocks until specific conditions were met, enabling dynamic program flow.
 
-### 💡 Practical Applications
+###  Practical Applications
 
   - Built simple calculators and decision-making scripts using variables and if statements.
   
@@ -35,7 +35,7 @@ This project was completed during the Data Technician Bootcamp week 6, focusing 
   
   - Demonstrated logical thinking and structured problem-solving through Python syntax.
 
-### 🚀 Outcomes
+###  Outcomes
 
   - Developed a strong foundation in Python programming and logical reasoning.
   
@@ -43,16 +43,16 @@ This project was completed during the Data Technician Bootcamp week 6, focusing 
   
   - Strengthened understanding of how Python interacts with users and processes data dynamically.
 
-  - 🧰 Tools Used
-  - 💻 Python (Google Colab / Jupyter Notebook)
-  - 🧮 Basic Python Libraries
-  - 🗂️ Notebook-based scripting and testing
+  -  Tools Used
+  -  Python (Google Colab / Jupyter Notebook)
+  -  Basic Python Libraries
+  -  Notebook-based scripting and testing
 ### Example
 <img width="1158" height="338" alt="Screenshot of Python code example of a simple desk system asking user for input of Age and name " src="https://github.com/user-attachments/assets/c884a714-e4e6-4921-8e6e-faccb40d8771" />
 
 <img width="1214" height="413" alt="Screenshot of Python code for a basic security check" src="https://github.com/user-attachments/assets/a60dee83-3f9d-4968-b7c5-399b688db775" />
 
-### 🧭 How to Use
+###  How to Use
 1. Download or clone the repository  
 Use the Code button on GitHub to download the project as a ZIP file or clone it to your local machine.
 
