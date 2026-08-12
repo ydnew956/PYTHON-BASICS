@@ -61,7 +61,7 @@ Execute each script to see how variables, print(), input(), type casting, loops,
 Many scripts will prompt you for input — simply type your response and press Enter.
 
 ### Example
-```
+```python
 print("Welcome to our community centre")
 name = input("Please enter your name here: ")
 age = input("Please enter your age here: ")
