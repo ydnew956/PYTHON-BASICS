@@ -61,7 +61,7 @@ Execute each script to see how variables, print(), input(), type casting, loops,
 Many scripts will prompt you for input — simply type your response and press Enter.
 
 ### Examples
-~~~
+~~~ python
 #creates a stair pattern using numbers
 for w in range(1, 6):
     for j in range(1, w + 1):# nested for loop
@@ -72,7 +72,7 @@ for w in range(1, 6):
 ~~~
 
 
-```
+```python
  #A simple calculator tool for a local community learning website.
 while True:
     print("1 - Addition")
