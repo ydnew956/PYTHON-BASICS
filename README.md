@@ -60,12 +60,43 @@ Launch the .py files in your preferred environment such as Google Colab, Jupyter
 Execute each script to see how variables, print(), input(), type casting, loops, and conditions work together.
 Many scripts will prompt you for input — simply type your response and press Enter.
 
-### Example
-```python
-print("Welcome to our community centre")
-name = input("Please enter your name here: ")
-age = input("Please enter your age here: ")
+### Examples
+~~~
+#creates a stair pattern using numbers
+for w in range(1, 6):
+    for j in range(1, w + 1):# nested for loop
+        print(j, end=" ")
+    print()
 
-print("Hi", name + ", " "welcome to the Community Centre! \nAt", age + ", " "you're eligible for our young adults programme.")
+
+~~~
 
 
+```
+ #A simple calculator tool for a local community learning website.
+while True:
+    print("1 - Addition")
+    print("2 - Subtraction")
+    print("3 - Multiplication")
+    print("4 - Division")
+    print("5 - Exit")
+
+    choice = input("Choose an option: ")
+
+    if choice == "5":
+        print("Exiting program.")
+        break
+
+    num1 = float(input("Enter first number: "))
+    num2 = float(input("Enter second number: "))
+
+    if choice == "1":
+        print(f"Result: {num1 + num2}")
+    elif choice == "2":
+        print(f"Result: {num1 - num2}")
+    elif choice == "3":
+        print(f"Result: {num1 * num2}")
+    elif choice == "4":
+        print(f"Result: {num1 / num2}")
+    else:
+        print("Invalid option. Please try again.")
